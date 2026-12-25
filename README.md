@@ -1,107 +1,85 @@
-# Hey, I'm Alireza 👋
+# Alireza Tavassoli
 
-Frontend Developer focused on building scalable, modern, and production-grade web applications.
+**AI-Native Product Engineer · Full-Stack Developer**
 
-I’ve worked on projects ranging from enterprise-level systems to international business platforms and high-performance interactive user interfaces.
+I design, engineer, and deliver software products that solve real business problems.
 
----
+My work spans the entire product lifecycle — from understanding business requirements and designing user experiences to software architecture, full-stack development, testing, production deployment, and continuous improvement.
 
-## 🚀 About Me
+I combine product thinking, modern software engineering, and AI-assisted development to turn complex requirements into practical, maintainable software systems.
 
-- Building modern applications with React ecosystems
-- Interested in scalable software architecture and large structured systems
-- Currently focused on frontend engineering while moving toward full-stack development
-- Passionate about clean architecture, maintainable code, and real-world product development
-- Strong interest in UI/UX quality, animations, and performance optimization
-- Continuously improving both technical and soft skills
+[Website](https://alirezatavassoli.ir) · [LinkedIn](https://www.linkedin.com/in/alireza-tavassoli-107b5b340) · [Instagram](https://www.instagram.com/alirezatavassoli.ir/) · [Email](mailto:alirezatavassoli76@gmail.com)
 
 ---
 
-## 🏗️ Projects & Experience
+## What I Do
 
-### Enterprise Hospital Management System
-Comprehensive web-based hospital management system with complex dashboard architecture, modular components, dynamic forms, inventory systems, and scalable UI structure.
+- **Product Engineering** — Turning business requirements into functional digital products.
+- **Software Architecture** — Designing modular, maintainable application architectures and data models.
+- **Full-Stack Development** — Building complete web applications, backend services, and databases.
+- **Product & UX Design** — Simplifying complex workflows into intuitive user experiences.
+- **Software Delivery** — Automated testing, CI/CD, production deployment, and ongoing maintenance.
+- **AI-Native Engineering** — Integrating AI into the software development lifecycle while maintaining engineering rigor and technical ownership.
 
-### Rojaboom Booking Platform
-Large-scale booking platform inspired by services such as Jabama and Jajiga.
+## Selected Work
 
-### Emilist.ae
-International business platform developed using modern frontend technologies.
+### Urology Platform
+**Healthcare Software & Clinical Operations · In Production**
 
-### Digital Menu Platform
-Mobile-optimized digital menu system for restaurants, cafes, and hospitality businesses.
+An end-to-end software platform for a specialized urology clinic, integrating online appointments, patient portals, reception management, physician workspaces, clinical workflows, patient queues, and medical resource coordination.
 
-### Interactive & Animated Web Applications
-Developed highly interactive interfaces and animation-heavy experiences using GSAP and modern frontend technologies.
+Responsible for requirements analysis, product design, software architecture, full-stack development, testing, deployment, and ongoing product evolution.
 
----
+### Enterprise Hospital Information System
+**Enterprise Healthcare Software**
 
-## 🛠️ Current Tech Stack
+Contributed to the modernization of a legacy hospital information system into a web-based application, working on complex clinical interfaces, modular components, dynamic forms, and enterprise workflows.
 
-### Frontend
-- React
-- Next.js
-- TypeScript
-- Tailwind CSS
-- Shadcn/UI
+### [Rojaboom](https://rojaboom.com/)
+**Online Reservation Platform**
 
-### UI & Animation
-- GSAP
-- Responsive Design
-- Dashboard Architecture
-- Component-Based Systems
+A web-based reservation platform developed with React and Next.js, focused on responsive interfaces and streamlined booking experiences.
 
-### Tools & Workflow
-- Git
-- Clean Code Principles
-- Unit Testing
+### Retail Commerce Platform
+**Custom Commerce Software · In Development**
 
----
+A custom commerce platform designed around real retail business requirements, modular architecture, modern storefront experiences, and business management workflows.
 
-## 📚 Currently Learning
+### Personal OS
+**Personal Management Software · In Development**
 
-- React Native (Android & iOS development)
-- SQL
-- Node.js
-- Backend Architecture
-- Full-Stack Application Development
-- Prompt Engineering
+An integrated system for managing projects, goals, planning, time, and personal finances.
 
----
+## Technology Stack
 
-## 🎯 Long-Term Goal
+| Domain | Technologies & Practices |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript |
+| Backend | Node.js, NestJS, REST APIs |
+| Database | PostgreSQL, Prisma, Data Modeling |
+| UI & UX | Tailwind CSS, shadcn/ui, Figma, Responsive Design |
+| Architecture | Modular Monolith, Domain Modeling, RBAC |
+| Quality | Unit Testing, Integration Testing, E2E Testing |
+| Delivery | Docker, GitHub Actions, CI/CD, Linux, PM2 |
 
-My long-term goal is to become a Software Architect and work on scalable, enterprise-grade, and high-structure software systems.
+## Engineering Philosophy
 
-I aim to build complete applications independently while designing maintainable architectures that can scale efficiently in real-world production environments.
+- Understand the problem before designing the solution.
+- Build for real users and measurable business value.
+- Keep software modular, maintainable, and reliable.
+- Deliver working products, validate assumptions, and improve continuously.
+- Use AI to amplify engineering capabilities, not replace engineering judgment.
 
----
+## Education
 
-## 🎓 Education
+M.Sc. in Software Engineering — In Progress
 
-Master’s Degree Student in Software Engineering.
+## Let's Connect
 
----
+Open to software engineering opportunities, custom product development, remote collaboration, and long-term business partnerships.
 
-## 💡 Development Philosophy
+**Website:** [alirezatavassoli.ir](https://alirezatavassoli.ir)
 
-I care deeply about:
-- Clean and maintainable code
-- Scalable architecture
-- User experience
-- Performance optimization
-- Long-term product quality
-- Continuous learning and improvement
+**LinkedIn:** [Alireza Tavassoli](https://www.linkedin.com/in/alireza-tavassoli-107b5b340)
 
----
-
-## 📫 Connect With Me
-
-- Portfolio: https://alirezign.ir //coming soon...
-- Email: alirezign@gmail.com
-
----
-
-## ⚡ Fun Fact
-
-I enjoy turning complex systems into clean and intuitive user experiences.
+**Email:** [alirezatavassoli76@gmail.com](mailto:alirezatavassoli76@gmail.com)
